@@ -1,0 +1,161 @@
+
+########## bcspwr10 ##########
+[nopref] mean execution time: 0.025 ms
+[nopref] std dev: 0.002 ms, CV: 8.0 %
+[pd4] mean execution time: 0.034 ms
+[pd4] std dev: 0.005 ms, CV: 14.7 %
+[pd8] mean execution time: 0.031 ms
+[pd8] std dev: 0.005 ms, CV: 16.1 %
+[pd16] mean execution time: 0.03 ms
+[pd16] std dev: 0.004 ms, CV: 13.3 %
+[pd32] mean execution time: 0.03 ms
+[pd32] std dev: 0.002 ms, CV: 6.7 %
+[pd45] mean execution time: 0.03 ms
+[pd45] std dev: 0.003 ms, CV: 10.0 %
+[pd64] mean execution time: 0.035 ms
+[pd64] std dev: 0.001 ms, CV: 2.9000000000000004 %
+[pd96] mean execution time: 0.034 ms
+[pd96] std dev: 0.001 ms, CV: 2.9000000000000004 %
+[pd128] mean execution time: 0.034 ms
+[pd128] std dev: 0.001 ms, CV: 2.9000000000000004 %
+
+########## ca-GrQc ##########
+[nopref] mean execution time: 0.051 ms
+[nopref] std dev: 0.001 ms, CV: 2.0 %
+[pd4] mean execution time: 0.066 ms
+[pd4] std dev: 0.012 ms, CV: 18.2 %
+[pd8] mean execution time: 0.062 ms
+[pd8] std dev: 0.001 ms, CV: 1.6 %
+[pd16] mean execution time: 0.061 ms
+[pd16] std dev: 0.002 ms, CV: 3.3000000000000003 %
+[pd32] mean execution time: 0.063 ms
+[pd32] std dev: 0.005 ms, CV: 7.9 %
+[pd45] mean execution time: 0.066 ms
+[pd45] std dev: 0.004 ms, CV: 6.1 %
+[pd64] mean execution time: 0.064 ms
+[pd64] std dev: 0.004 ms, CV: 6.2 %
+[pd96] mean execution time: 0.065 ms
+[pd96] std dev: 0.003 ms, CV: 4.6 %
+[pd128] mean execution time: 0.065 ms
+[pd128] std dev: 0.002 ms, CV: 3.1 %
+
+########## ex15 ##########
+[nopref] mean execution time: 0.055 ms
+[nopref] std dev: 0.003 ms, CV: 5.5 %
+[pd4] mean execution time: 0.212 ms
+[pd4] std dev: 0.58 ms, CV: 273.6 %
+[pd8] mean execution time: 0.083 ms
+[pd8] std dev: 0.008 ms, CV: 9.6 %
+[pd16] mean execution time: 0.067 ms
+[pd16] std dev: 0.004 ms, CV: 6.0 %
+[pd32] mean execution time: 0.067 ms
+[pd32] std dev: 0.001 ms, CV: 1.5 %
+[pd45] mean execution time: 0.066 ms
+[pd45] std dev: 0.003 ms, CV: 4.5 %
+[pd64] mean execution time: 0.066 ms
+[pd64] std dev: 0.002 ms, CV: 3.0 %
+[pd96] mean execution time: 0.069 ms
+[pd96] std dev: 0.012 ms, CV: 17.4 %
+[pd128] mean execution time: 0.067 ms
+[pd128] std dev: 0.003 ms, CV: 4.5 %
+
+########## n4c6-b13 ##########
+[nopref] mean execution time: 0.042 ms
+[nopref] std dev: 0.003 ms, CV: 7.1 %
+[pd4] mean execution time: 0.059 ms
+[pd4] std dev: 0.002 ms, CV: 3.4000000000000004 %
+[pd8] mean execution time: 0.08 ms
+[pd8] std dev: 0.044 ms, CV: 55.00000000000001 %
+[pd16] mean execution time: 0.061 ms
+[pd16] std dev: 0.011 ms, CV: 18.0 %
+[pd32] mean execution time: 0.068 ms
+[pd32] std dev: 0.024 ms, CV: 35.3 %
+[pd45] mean execution time: 0.058 ms
+[pd45] std dev: 0.002 ms, CV: 3.4000000000000004 %
+[pd64] mean execution time: 0.063 ms
+[pd64] std dev: 0.01 ms, CV: 15.9 %
+[pd96] mean execution time: 0.056 ms
+[pd96] std dev: 0.002 ms, CV: 3.5999999999999996 %
+[pd128] mean execution time: 0.06 ms
+[pd128] std dev: 0.004 ms, CV: 6.7 %
+
+########## ca-AstroPh ##########
+[nopref] mean execution time: 0.384 ms
+[nopref] std dev: 0.013 ms, CV: 3.4000000000000004 %
+[pd4] mean execution time: 0.446 ms
+[pd4] std dev: 0.068 ms, CV: 15.2 %
+[pd8] mean execution time: 0.384 ms
+[pd8] std dev: 0.023 ms, CV: 6.0 %
+[pd16] mean execution time: 0.462 ms
+[pd16] std dev: 0.387 ms, CV: 83.8 %
+[pd32] mean execution time: 0.367 ms
+[pd32] std dev: 0.006 ms, CV: 1.6 %
+[pd45] mean execution time: 0.368 ms
+[pd45] std dev: 0.007 ms, CV: 1.9 %
+[pd64] mean execution time: 0.37 ms
+[pd64] std dev: 0.016 ms, CV: 4.3 %
+[pd96] mean execution time: 0.369 ms
+[pd96] std dev: 0.013 ms, CV: 3.5000000000000004 %
+[pd128] mean execution time: 0.386 ms
+[pd128] std dev: 0.009 ms, CV: 2.3 %
+
+########## poisson3Da ##########
+[nopref] mean execution time: 0.218 ms
+[nopref] std dev: 0.015 ms, CV: 6.9 %
+[pd4] mean execution time: 0.281 ms
+[pd4] std dev: 0.011 ms, CV: 3.9 %
+[pd8] mean execution time: 0.338 ms
+[pd8] std dev: 0.24 ms, CV: 71.0 %
+[pd16] mean execution time: 0.298 ms
+[pd16] std dev: 0.032 ms, CV: 10.7 %
+[pd32] mean execution time: 0.283 ms
+[pd32] std dev: 0.013 ms, CV: 4.6 %
+[pd45] mean execution time: 0.285 ms
+[pd45] std dev: 0.033 ms, CV: 11.600000000000001 %
+[pd64] mean execution time: 0.281 ms
+[pd64] std dev: 0.017 ms, CV: 6.0 %
+[pd96] mean execution time: 0.275 ms
+[pd96] std dev: 0.011 ms, CV: 4.0 %
+[pd128] mean execution time: 0.299 ms
+[pd128] std dev: 0.028 ms, CV: 9.4 %
+
+########## p2p-Gnutella31 ##########
+[nopref] mean execution time: 0.258 ms
+[nopref] std dev: 0.01 ms, CV: 3.9 %
+[pd4] mean execution time: 0.295 ms
+[pd4] std dev: 0.009 ms, CV: 3.1 %
+[pd8] mean execution time: 0.3 ms
+[pd8] std dev: 0.011 ms, CV: 3.6999999999999997 %
+[pd16] mean execution time: 0.306 ms
+[pd16] std dev: 0.019 ms, CV: 6.2 %
+[pd32] mean execution time: 0.316 ms
+[pd32] std dev: 0.009 ms, CV: 2.8000000000000003 %
+[pd45] mean execution time: 0.328 ms
+[pd45] std dev: 0.056 ms, CV: 17.1 %
+[pd64] mean execution time: 0.321 ms
+[pd64] std dev: 0.02 ms, CV: 6.2 %
+[pd96] mean execution time: 0.314 ms
+[pd96] std dev: 0.012 ms, CV: 3.8 %
+[pd128] mean execution time: 0.315 ms
+[pd128] std dev: 0.021 ms, CV: 6.7 %
+
+########## ex5 ##########
+[nopref] mean execution time: 0.174 ms
+[nopref] std dev: 0.014 ms, CV: 8.0 %
+[pd4] mean execution time: 0.194 ms
+[pd4] std dev: 0.006 ms, CV: 3.1 %
+[pd8] mean execution time: 0.224 ms
+[pd8] std dev: 0.075 ms, CV: 33.5 %
+[pd16] mean execution time: 0.209 ms
+[pd16] std dev: 0.042 ms, CV: 20.1 %
+[pd32] mean execution time: 0.185 ms
+[pd32] std dev: 0.007 ms, CV: 3.8 %
+[pd45] mean execution time: 0.187 ms
+[pd45] std dev: 0.008 ms, CV: 4.3 %
+[pd64] mean execution time: 0.185 ms
+[pd64] std dev: 0.007 ms, CV: 3.8 %
+[pd96] mean execution time: 0.187 ms
+[pd96] std dev: 0.016 ms, CV: 8.6 %
+[pd128] mean execution time: 0.194 ms
+[pd128] std dev: 0.006 ms, CV: 3.1 %
+ALL DONE
