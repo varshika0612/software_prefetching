@@ -1,0 +1,45 @@
+=== nopref ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.205 ms
+std dev: 0.045 ms, CV: 22.0 %
+=== pd1 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.307 ms
+std dev: 0.046 ms, CV: 15.0 %
+=== pd4 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.307 ms
+std dev: 0.045 ms, CV: 14.7 %
+=== pd8 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.282 ms
+std dev: 0.027 ms, CV: 9.6 %
+=== pd16 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.346 ms
+std dev: 0.05 ms, CV: 14.499999999999998 %
+=== pd32 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.384 ms
+std dev: 0.075 ms, CV: 19.5 %
+=== pd45 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.346 ms
+std dev: 0.024 ms, CV: 6.9 %
+=== pd64 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.347 ms
+std dev: 0.03 ms, CV: 8.6 %
+=== pd96 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.338 ms
+std dev: 0.03 ms, CV: 8.9 %
+=== pd128 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.375 ms
+std dev: 0.062 ms, CV: 16.5 %
+=== pd256 ===
+sparse matrix nnz: 335544, nnz size: 2.56 MB, saved as/home/vrk/Desktop/cs683_project/asap/asap-inputs/sparse_matrix_i-8192_j-8192_dens-0.005_form-csr_vtype-float64.npz
+mean execution time: 0.325 ms
+std dev: 0.011 ms, CV: 3.4000000000000004 %
+ALL DONE
