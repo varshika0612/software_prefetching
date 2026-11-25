@@ -2,6 +2,8 @@
 
 CS683 course project — Checkpoint 2.
 
+The report PDF is available as [683_report (1).pdf](<./683_report (1).pdf>).
+
 This project evaluates an adaptive wrapper for ASaP's sparse matrix-vector
 (SpMV) and sparse matrix-matrix (SpMM) drivers. The wrapper skips software
 prefetching when the dense operand fits within a configured cache budget; when
